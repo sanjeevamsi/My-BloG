@@ -1,6 +1,6 @@
 const Navbar = () => {
 
-    const title = "Dojo Blog";
+    const title = "My Blog";
     return (
         <nav className="navbar">
             <h1>{ title }</h1>
